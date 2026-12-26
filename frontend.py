@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://localhost:8000/predict"
+API_URL = "https://restaurant-revenue-prediction-1-eu8p.onrender.com/predict"
 
 st.title("Restaurant Revenue Predictor")
 st.markdown("Enter the restaurant details below:")
